@@ -1,0 +1,6 @@
+{
+    "course": "Python Programming",
+    "week": 2,
+    "topics": ["Lists", "Tuples", "Dictionaries", "File Handling", "JSON"],
+    "status": "In Progress"
+}
